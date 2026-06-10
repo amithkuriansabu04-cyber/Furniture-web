@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Changa+One:ital@0;1&family=Dosis:wght@200..800&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+        <!-- aos animation -->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- nabar -->
+    <nav class="navbar">
+        <a class="brand" href="">
+            <i class="fa-solid fa-couch"></i>
+            <span class="brandname">IFurniture</span>
+        </a>
+        <!-- checkbox -->
+        <input type="checkbox" id="check">
+        <!-- label include 2 icons -->
+        <label for="check" class="icons">
+            <!-- menu icon -->
+            <i id="menuicon" class="fa-solid fa-bars"></i>
+            <!-- close icon -->
+            <i id="cancelid" class="fa-solid fa-xmark"></i>
+        </label>
+        <!-- links -->
+        <ul class="navlinks">
+            <li class="links"><a href="#home" class="link">Home</a></li>
+            <li class="links"><a href="#products" class="link">products</a></li>
+            <li class="links"><a href="#about" class="link">About</a></li>
+            <li class="links"><a href="#contact" class="link">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- hero section -->
+     <section id="home" class="hero">
+        <!-- text content -->
+         <div class="herotext">
+            <h1 id="herotitle">Modern Furniture For your Home</h1>
+            <p id="heroPara">Discover stylish and comfortable furniture for your living room, bedroom and office</p>
+           <button class="heroButton">Shop Now</button>
+         </div>
+         <!-- image content -->
+          <div data-aos="zoom-in-right" class="heroimg">
+            <img id="furnitureimg" src="./image/Modern Living Room with Art and Plants - Copy.png" alt="no image">
+          </div>
+     </section>
+    <!-- products section -->
+     <section id="products" class="products">
+        <!-- heading -->
+         <h2 class="productHead">Our Products</h2>
+         <!-- product container -->
+          <div class="productContainer">
+         <!-- cards 1 -->
+          <div class="card">
+            <!-- image  -->
+             <img class="cardimg" src="./image/Modern Elegant Chair.png" alt="no  image">
+             <!-- product name -->
+             <h3 class="productname">Chair</h3>
+             <!-- price -->
+              <p class="price">$120</p>
+              <!-- button -->
+               <button class="heroButton">Buy Now</button>
+          </div>
+          <!-- cards 2 -->
+           <div class="card">
+            <!-- image  -->
+             <img class="cardimg" src="./image/Modern Interior Design.png" alt="no  image">
+             <!-- product name -->
+             <h3 class="productname">Table</h3>
+             <!-- price -->
+              <p class="price">$520</p>
+              <!-- button -->
+               <button class="heroButton">Buy Now</button>
+          </div>
+           <!-- cards 3 -->
+            <div class="card">
+            <!-- image  -->
+             <img class="cardimg" src="./image/Minimalist Living Room with Tufted Sofa.png" alt="no  image">
+             <!-- product name -->
+             <h3 class="productname">Sofa</h3>
+             <!-- price -->
+              <p class="price">$650</p>
+              <!-- button -->
+               <button class="heroButton">Buy Now</button>
+          </div>
+          </div>
+     </section>
+    <!--banner  -->
+    <section id="about" class="banner">
+        <!-- heading -->
+         <h2 class="abouthead">About Us</h2>
+         <p class="aboutpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolores omnis aliquam excepturi laboriosam itaque aut mollitia modi. Repellat reiciendis neque eum minima perspiciatis pariatur facere assumenda dolores repudiandae officia? Sapiente.</p>
+         <button class="heroButton aboutbutton">Let's Talk</button>
+    </section>
+    <!-- footer -->
+     <section id="contact" class="Contact">
+        
+            <!-- contacttext -->
+             <div class="contacttext">
+               <h3 class="contacthead">Contact Us</h3>
+               <h4 class="contactph">+100-907890</h4>
+               <p class="contactmail">info@gmail.com</p>
+                <!--icons  -->
+                <div class="socialicons">
+                    <a class="smlink" href="https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F"><i class="fa-brands fa-square-facebook" target="-blank"></i></a>
+                    <a class="smlink" href="https://www.instagram.com/" target="-blank"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a class="smlink" href="https://www.google.com/search?gs_ssp=eJzj4tLP1TfIyDMsS05XYDRgdGDwYi8pzywpSS0CAFnOB00&q=twitter&rlz=1C1WHAR_enIN1087IN1087&oq=twiter&gs_lcrp=EgZjaHJvbWUqFwgCEC4YChgLGIMBGMcBGLEDGNEDGIAEMgYIABBFGDkyDQgBEAAYkQIYgAQYigUyFwgCEC4YChgLGIMBGMcBGLEDGNEDGIAEMg0IAxAAGJECGIAEGIoFMg4IBBAAGAoYCxixAxiABDIRCAUQABgKGAsYgwEYsQMYgAQyEQgGEAAYChgLGIMBGLEDGIAEMgYIBxBFGDzSAQg1Mjc4ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8" target="-blank"><i class="fa-brands fa-square-x-twitter"></i></a>
+                    <a class="smlink" href="https://www.pinterest.com/" target="-blank"><i class="fa-brands fa-square-pinterest"></i></a>
+                </div>
+             </div>
+        
+         <!-- subscribe -->
+          <div class="sub">
+            <h3 class="subhead">Join Our Mail List</h3>
+            <div class="subbox">
+                <input class="subtyp" type="text" placeholder="Email">
+                <button class="subbutton">Subscribe Now</button>
+            </div>
+          </div>
+           
+     </section>
+     <!-- footer -->
+            <footer class="footer">
+                <p>&copy;May 2026 Design by ,All Right Reserved</p>
+            </footer>
+</body>
+    <!-- .aos animation cdn link -->
+     
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<!-- aos initialisation -->
+ <script>
+  AOS.init();
+</script>
+</html>
